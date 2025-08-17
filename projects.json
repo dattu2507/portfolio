@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Project A",
+    "imageSrc": "projects/urlshortener.png",
+    "description": "This is a project made to learn the latest languages by building an app.",
+    "skills": ["React", "Express", "Node"],
+    "source": "https://github.com/dattu2507/22VE1A0412"
+  },
+  {
+    "title": "Crypto Matching Engine",
+    "imageSrc": "projects/project.png",
+    "description": "This is a project to match live bidding of crypto currency like bitcoin.",
+    "skills": ["FastAPI", "Python", "WebSocket"],
+    "source": "https://github.com/dattu2507/matching_engine_project"
+  }
+]
